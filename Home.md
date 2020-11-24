@@ -1,1 +1,1 @@
-Welcome to the D-Power wiki!
+Hello... Welcome to the D-Power wiki!
